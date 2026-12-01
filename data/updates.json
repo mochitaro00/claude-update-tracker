@@ -1,6 +1,6 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-01",
+    "lastUpdated": "2026-12-02",
     "version": "1.0.0"
   },
   "updates": [
@@ -10030,6 +10030,43 @@
       "title": "Projects (beta) for Team and Enterprise plans",
       "titleEn": "Projects (beta) for Team and Enterprise plans",
       "description": "The new version of projects is now in beta on Team and Enterprise plans. Users can hand Claude a stream of related work in one conversation, and an owner turns it on in Organization settings. For eligible Team organizations, it starts turning on by default December 9 unless an owner selects \"Keep disabled.\" For more information, see Turn on the new version of projects for your Team or Enterprise organization.",
+      "source": "apps",
+      "platforms": [
+        "claude-ai",
+        "desktop"
+      ],
+      "category": "feature",
+      "importance": "minor",
+      "tags": [
+        "apps"
+      ],
+      "link": "https://support.claude.com/en/articles/12138966-release-notes"
+    },
+    {
+      "id": "2026-12-01-claude-code-v2-1-334",
+      "date": "2026-12-01",
+      "title": "Claude Code v2.1.334",
+      "titleEn": "Claude Code v2.1.334",
+      "description": "Added a search box to `/model` when the list has more tha...、Windows: Added `/desktop` and `claude --desktop` on Arm c...、Added an Auto-compact window row to `/config` to see and ...",
+      "source": "code",
+      "platforms": [
+        "claude-code-cli",
+        "claude-code-vscode"
+      ],
+      "category": "feature",
+      "importance": "minor",
+      "tags": [
+        "claude-code",
+        "v2.1.334"
+      ],
+      "link": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md"
+    },
+    {
+      "id": "2026-12-01-apps-time-spent-in-your-monthly-recap",
+      "date": "2026-12-01",
+      "title": "Time spent in your monthly recap",
+      "titleEn": "Time spent in your monthly recap",
+      "description": "The monthly recap on the Reflect page in Settings now shows an estimate of your time with Claude, for days starting from November 22, 2026. For more information, see See your monthly recap. Claude for Apple Watch",
       "source": "apps",
       "platforms": [
         "claude-ai",
