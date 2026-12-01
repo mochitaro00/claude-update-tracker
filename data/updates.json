@@ -1,6 +1,6 @@
 {
   "meta": {
-    "lastUpdated": "2026-11-26",
+    "lastUpdated": "2026-12-01",
     "version": "1.0.0"
   },
   "updates": [
@@ -10004,6 +10004,43 @@
         "v2.1.332"
       ],
       "link": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md"
+    },
+    {
+      "id": "2026-11-30-claude-code-v2-1-333",
+      "date": "2026-11-30",
+      "title": "Claude Code v2.1.333",
+      "titleEn": "Claude Code v2.1.333",
+      "description": "Added REVIEW.md support to `/code-review`: local reviews ...、Added the ability for Claude to stop one running agent of...、Gateway: Added `error.details.error_code: spend_limit_rea...",
+      "source": "code",
+      "platforms": [
+        "claude-code-cli",
+        "claude-code-vscode"
+      ],
+      "category": "feature",
+      "importance": "minor",
+      "tags": [
+        "claude-code",
+        "v2.1.333"
+      ],
+      "link": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md"
+    },
+    {
+      "id": "2026-11-30-apps-projects-beta-for-team-and-enterprise-plans",
+      "date": "2026-11-30",
+      "title": "Projects (beta) for Team and Enterprise plans",
+      "titleEn": "Projects (beta) for Team and Enterprise plans",
+      "description": "The new version of projects is now in beta on Team and Enterprise plans. Users can hand Claude a stream of related work in one conversation, and an owner turns it on in Organization settings. For eligible Team organizations, it starts turning on by default December 9 unless an owner selects \"Keep disabled.\" For more information, see Turn on the new version of projects for your Team or Enterprise organization.",
+      "source": "apps",
+      "platforms": [
+        "claude-ai",
+        "desktop"
+      ],
+      "category": "feature",
+      "importance": "minor",
+      "tags": [
+        "apps"
+      ],
+      "link": "https://support.claude.com/en/articles/12138966-release-notes"
     }
   ]
 }
