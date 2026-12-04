@@ -1,6 +1,6 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-04",
+    "lastUpdated": "2026-12-05",
     "version": "1.0.0"
   },
   "updates": [
@@ -10114,6 +10114,25 @@
       "tags": [
         "claude-code",
         "v2.1.335"
+      ],
+      "link": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md"
+    },
+    {
+      "id": "2026-12-04-claude-code-v2-1-337",
+      "date": "2026-12-04",
+      "title": "Claude Code v2.1.337",
+      "titleEn": "Claude Code v2.1.337",
+      "description": "Added `overflowY=\"scroll\"` for a mod's pane, unbound chor...、Added `/plugin install <git address>` in the terminal: ty...、Added picture cards for mods: in the terminal, a `Button`...",
+      "source": "code",
+      "platforms": [
+        "claude-code-cli",
+        "claude-code-vscode"
+      ],
+      "category": "feature",
+      "importance": "minor",
+      "tags": [
+        "claude-code",
+        "v2.1.337"
       ],
       "link": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md"
     }
