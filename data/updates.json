@@ -1,6 +1,6 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-10",
+    "lastUpdated": "2026-12-11",
     "version": "1.0.0"
   },
   "updates": [
@@ -10190,6 +10190,25 @@
       "tags": [
         "claude-code",
         "v2.1.341"
+      ],
+      "link": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md"
+    },
+    {
+      "id": "2026-12-10-claude-code-v2-1-345",
+      "date": "2026-12-10",
+      "title": "Claude Code v2.1.345",
+      "titleEn": "Claude Code v2.1.345",
+      "description": "Added a way to resume workflows that failed or that you s...、Added Shift-click to select text in fullscreen mode witho...、Added a notice for subscribers that fast mode draws from ...",
+      "source": "code",
+      "platforms": [
+        "claude-code-cli",
+        "claude-code-vscode"
+      ],
+      "category": "feature",
+      "importance": "minor",
+      "tags": [
+        "claude-code",
+        "v2.1.345"
       ],
       "link": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md"
     }
