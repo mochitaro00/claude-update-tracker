@@ -1,6 +1,6 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-11",
+    "lastUpdated": "2026-12-12",
     "version": "1.0.0"
   },
   "updates": [
@@ -10209,6 +10209,25 @@
       "tags": [
         "claude-code",
         "v2.1.345"
+      ],
+      "link": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md"
+    },
+    {
+      "id": "2026-12-11-claude-code-v2-1-346",
+      "date": "2026-12-11",
+      "title": "Claude Code v2.1.346",
+      "titleEn": "Claude Code v2.1.346",
+      "description": "Added `sandbox.allowNewRepositories` for macOS: with it o...、Added a warning to `claude plugin uninstall` and `/plugin...、Added `OTEL_LOG_SYSTEM_PROMPTS`, which puts custom and ap...",
+      "source": "code",
+      "platforms": [
+        "claude-code-cli",
+        "claude-code-vscode"
+      ],
+      "category": "feature",
+      "importance": "minor",
+      "tags": [
+        "claude-code",
+        "v2.1.346"
       ],
       "link": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md"
     }
