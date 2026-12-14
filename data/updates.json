@@ -1,6 +1,6 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-12",
+    "lastUpdated": "2026-12-15",
     "version": "1.0.0"
   },
   "updates": [
@@ -10228,6 +10228,25 @@
       "tags": [
         "claude-code",
         "v2.1.346"
+      ],
+      "link": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md"
+    },
+    {
+      "id": "2026-12-14-claude-code-v2-1-347",
+      "date": "2026-12-14",
+      "title": "Claude Code v2.1.347",
+      "titleEn": "Claude Code v2.1.347",
+      "description": "Added `/eval-builder` (beta on paid Claude plans) to test...、Added a prompt to allow an action that auto mode blocked,...、Added a prompt in VS Code and background sessions before ...",
+      "source": "code",
+      "platforms": [
+        "claude-code-cli",
+        "claude-code-vscode"
+      ],
+      "category": "feature",
+      "importance": "minor",
+      "tags": [
+        "claude-code",
+        "v2.1.347"
       ],
       "link": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md"
     }
