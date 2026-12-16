@@ -1,6 +1,6 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-16",
+    "lastUpdated": "2026-12-17",
     "version": "1.0.0"
   },
   "updates": [
@@ -10266,6 +10266,44 @@
       "tags": [
         "claude-code",
         "v2.1.348"
+      ],
+      "link": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md"
+    },
+    {
+      "id": "2026-12-16-claude-code-v2-1-350",
+      "date": "2026-12-16",
+      "title": "Claude Code v2.1.350",
+      "titleEn": "Claude Code v2.1.350",
+      "description": "Bug fixes and reliability improvements",
+      "source": "code",
+      "platforms": [
+        "claude-code-cli",
+        "claude-code-vscode"
+      ],
+      "category": "improvement",
+      "importance": "minor",
+      "tags": [
+        "claude-code",
+        "v2.1.350"
+      ],
+      "link": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md"
+    },
+    {
+      "id": "2026-12-16-claude-code-v2-1-349",
+      "date": "2026-12-16",
+      "title": "Claude Code v2.1.349",
+      "titleEn": "Claude Code v2.1.349",
+      "description": "Added subscribing to events from MCP servers (opt-in beta...、Added Claude Platform, a built-in plugin that searches th...、Added a sign-in prompt when an MCP server or a claude.ai ...",
+      "source": "code",
+      "platforms": [
+        "claude-code-cli",
+        "claude-code-vscode"
+      ],
+      "category": "feature",
+      "importance": "minor",
+      "tags": [
+        "claude-code",
+        "v2.1.349"
       ],
       "link": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md"
     }
