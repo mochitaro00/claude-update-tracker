@@ -1,6 +1,6 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-18",
+    "lastUpdated": "2026-12-19",
     "version": "1.0.0"
   },
   "updates": [
@@ -10342,6 +10342,25 @@
       "tags": [
         "claude-code",
         "v2.1.351"
+      ],
+      "link": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md"
+    },
+    {
+      "id": "2026-12-18-claude-code-v2-1-353",
+      "date": "2026-12-18",
+      "title": "Claude Code v2.1.353",
+      "titleEn": "Claude Code v2.1.353",
+      "description": "Skills from MCP servers are now generally available、Added `earlier_results` to `claude -p --output-format jso...、Added `ctrl+x d` to deny a blocked site or command and go...",
+      "source": "code",
+      "platforms": [
+        "claude-code-cli",
+        "claude-code-vscode"
+      ],
+      "category": "feature",
+      "importance": "minor",
+      "tags": [
+        "claude-code",
+        "v2.1.353"
       ],
       "link": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md"
     }
