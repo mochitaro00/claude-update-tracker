@@ -1,6 +1,6 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-24",
+    "lastUpdated": "2026-12-25",
     "version": "1.0.0"
   },
   "updates": [
@@ -10437,6 +10437,25 @@
       "tags": [
         "claude-code",
         "v2.1.357"
+      ],
+      "link": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md"
+    },
+    {
+      "id": "2026-12-24-claude-code-v2-1-358",
+      "date": "2026-12-24",
+      "title": "Claude Code v2.1.358",
+      "titleEn": "Claude Code v2.1.358",
+      "description": "Windows: Improved auto mode to check an `rm` in Git Bash ...",
+      "source": "code",
+      "platforms": [
+        "claude-code-cli",
+        "claude-code-vscode"
+      ],
+      "category": "improvement",
+      "importance": "minor",
+      "tags": [
+        "claude-code",
+        "v2.1.358"
       ],
       "link": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md"
     }
